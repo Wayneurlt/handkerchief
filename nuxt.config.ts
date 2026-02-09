@@ -5,7 +5,6 @@ export default defineNuxtConfig({
     "@nuxt/ui",
     "@nuxtjs/tailwindcss",
     "@nuxt/icon",
-    "@prisma/nuxt",
     "nuxt-auth-utils",
     "notivue/nuxt",
     "@nuxt/image",
@@ -17,6 +16,9 @@ export default defineNuxtConfig({
     "notivue/animations.css",
   ],
   runtimeConfig: {
+    // Private keys (server-side only)
+    emailRecipient: process.env.EMAIL_RECIPIENT || 'wayneurlt@gmail.com',
+    resendApiKey: process.env.RESEND_API_KEY || '',
     oauth: {
       google: {
         clientId: "",

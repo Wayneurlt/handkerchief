@@ -1,5 +1,5 @@
 <template>
-  <section class="">
+  <section class="min-h-screen">
     <NuxtPage />
     <Notivue v-slot="item">
       <Notification :item="item" />
